@@ -1,0 +1,164 @@
+{
+  "identity": {
+    "persona": "E1",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "Purple/Teal gradients",
+      "Inter font everywhere",
+      "Centered layouts",
+      "Soft shadows",
+      "Rounded corners (for this specific project)"
+    ]
+  },
+  "project_context": {
+    "app_name": "Dark Intel Sports",
+    "type": "Sports Betting Dashboard",
+    "aesthetic": "Cyberpunk / Terminal / Military Intelligence",
+    "theme": "dark",
+    "emotional_tone": "Precision, High-Stakes, System-Level, Underground"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Rajdhani, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Rajdhani:wght@500;600;700&display=swap",
+    "usage_rules": {
+      "headings": "Uppercase, tracking-wide, Rajdhani font. Use for section titles and team names.",
+      "data": "JetBrains Mono. Use for ALL odds, scores, timers, and wallet balances.",
+      "body": "Inter. Use for descriptive text only (rules, news)."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "void": "#050505",
+        "surface": "#0A0A0A",
+        "panel": "#111111"
+      },
+      "primary": {
+        "neon_lime": "#39FF14",
+        "dim_lime": "rgba(57, 255, 20, 0.1)"
+      },
+      "secondary": {
+        "cyber_red": "#FF003C",
+        "dim_red": "rgba(255, 0, 60, 0.1)"
+      },
+      "accent": {
+        "electric_cyan": "#00F0FF",
+        "dim_cyan": "rgba(0, 240, 255, 0.1)"
+      },
+      "text": {
+        "primary": "#E0E0E0",
+        "secondary": "#808080",
+        "muted": "#404040"
+      },
+      "border": {
+        "default": "#333333",
+        "active": "#39FF14"
+      }
+    },
+    "semantic_mapping": {
+      "win": "text-[#39FF14]",
+      "loss": "text-[#FF003C]",
+      "live": "text-[#FF003C] animate-pulse",
+      "odds_positive": "text-[#39FF14]",
+      "odds_negative": "text-[#E0E0E0]",
+      "system_status": "text-[#39FF14]"
+    }
+  },
+  "visual_enhancers": {
+    "borders": "1px solid borders everywhere. No soft shadows. Use 'border-white/10' for subtle separation.",
+    "corners": "rounded-none (Sharp edges) or custom clip-path for chamfered corners.",
+    "effects": [
+      "Scanlines: repeating-linear-gradient(0deg, transparent, transparent 2px, #000 3px)",
+      "Glow: drop-shadow-[0_0_8px_rgba(57,255,20,0.5)] for active elements",
+      "Glitch: CSS animation on hover for main headers"
+    ],
+    "backgrounds": "Grid pattern overlay on the main background (opacity 0.05)."
+  },
+  "layout_strategy": {
+    "grid_system": "Bento Grid Mode B (High Density)",
+    "spacing": "Compact but breathable. Use p-4 for cards, gap-2 for grids.",
+    "structure": {
+      "sidebar": "Fixed left, terminal style list.",
+      "main_content": "Scrollable, grid of live matches.",
+      "bet_slip": "Fixed right (desktop) or Drawer (mobile), receipt style."
+    }
+  },
+  "components": {
+    "Card": {
+      "style": "bg-[#0A0A0A] border border-white/10 hover:border-[#39FF14]/50 transition-colors duration-300 rounded-none",
+      "content_padding": "p-4"
+    },
+    "Button": {
+      "primary": "bg-[#39FF14] text-black font-bold uppercase tracking-wider hover:bg-[#32CC12] rounded-none font-mono",
+      "secondary": "bg-transparent border border-[#39FF14] text-[#39FF14] hover:bg-[#39FF14]/10 rounded-none font-mono",
+      "destructive": "bg-[#FF003C] text-white hover:bg-[#CC0030] rounded-none font-mono"
+    },
+    "Badge": {
+      "live": "bg-[#FF003C]/20 text-[#FF003C] border border-[#FF003C]/50 animate-pulse rounded-none px-2 py-0.5 text-xs font-mono",
+      "sport": "bg-white/5 text-white/80 border border-white/10 rounded-none px-2 py-0.5 text-xs font-mono"
+    },
+    "Input": {
+      "style": "bg-black border-b border-white/20 focus:border-[#39FF14] outline-none text-[#39FF14] font-mono rounded-none px-0 py-2 placeholder:text-white/20"
+    }
+  },
+  "image_urls": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1640817765148-7fc976b73dfb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxBbWVyaWNhbiUyMGZvb3RiYWxsJTIwcGxheWVyJTIwYWN0aW9uJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY4NzU5OTc0fDA&ixlib=rb-4.1.0&q=85",
+        "category": "NFL",
+        "description": "Football player in dark setting"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763893312677-f408d814a244?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHw0fHxCYXNrZXRiYWxsJTIwcGxheWVyJTIwZHVua2luZyUyMG5lb24lMjBsaWdodHN8ZW58MHx8fHwxNzY4NzU5OTc3fDA&ixlib=rb-4.1.0&q=85",
+        "category": "NBA",
+        "description": "Basketball player dunking with neon"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676746424139-77f8bd8922a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxTb2NjZXIlMjBzdGFkaXVtJTIwbmlnaHQlMjBsaWdodHN8ZW58MHx8fHwxNzY4NzU5OTc5fDA&ixlib=rb-4.1.0&q=85",
+        "category": "Soccer",
+        "description": "Soccer stadium at night"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551241784-c1ec0c6906ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHw0fHxJY2UlMjBob2NrZXklMjBwbGF5ZXIlMjBzaWxob3VldHRlJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY4NzYwMDUyfDA&ixlib=rb-4.1.0&q=85",
+        "category": "NHL",
+        "description": "Hockey player silhouette"
+      }
+    ]
+  },
+  "instructions_to_main_agent": {
+    "setup": [
+      "Install fonts: Rajdhani and JetBrains Mono.",
+      "Configure Tailwind colors with the neon palette.",
+      "Set body background to #050505.",
+      "Create a 'Scanline' component that overlays the entire app."
+    ],
+    "implementation_rules": [
+      "DO NOT use rounded corners. Set 'rounded-none' globally or in theme.",
+      "Use 'uppercase' for all labels and headers.",
+      "Use 'font-mono' (JetBrains Mono) for ALL numbers (odds, scores, money).",
+      "Create a 'GlitchText' component for the main logo/header.",
+      "Ensure the 'Bet Slip' looks like a printed receipt or a digital terminal log."
+    ]
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) - BUT KEEP IT DARK/SMOKED GLASS.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Components MUST use named exports",
+    "Pages MUST use default exports",
+    "Use sonner for toasts"
+  ]
+}
